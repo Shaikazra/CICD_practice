@@ -1,5 +1,7 @@
 name: Second workflow 
 on: push
+branches:
+  - main
 jobs:
   first-jobs:
     runs-on: ubuntu-latest
@@ -11,5 +13,3 @@ jobs:
     steps:
       - name: "welcome"
         run: echo "welcome to my  second workflow"
-
-    
